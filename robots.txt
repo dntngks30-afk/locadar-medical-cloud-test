@@ -1,0 +1,3 @@
+# LOCADAR domain-migration test page
+User-agent: *
+Disallow: /
